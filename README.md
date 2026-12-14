@@ -1,16 +1,50 @@
-## Hi there 👋
 
-<!--
-**zeleke95-del/zeleke95-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Leon Hoppe
 
-Here are some ideas to get you started:
+### IT Infrastructure | AI Engineering & Automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+IT professional with a background in mechanical engineering
+and hands-on experience in IT infrastructure, endpoint management,
+technical support and IT rollout projects.
+
+Currently expanding my expertise in AI Engineering,
+Machine Learning and intelligent automation.
+
+## Technical Skills
+
+### IT Infrastructure & Modern Workplace
+- Active Directory & Microsoft Entra ID
+- Microsoft Intune & Endpoint Management
+- Windows Client Management
+- Networking & IT Operations
+- IT Service Management
+
+### Programming & Automation
+- Python
+- PowerShell
+- SQL
+- Git & GitHub
+
+### AI & Machine Learning
+- Scikit-learn
+- Supervised Learning
+- Local LLM Deployment with Ollama
+- Prompt Engineering
+- Model Evaluation
+- Inference Performance Monitoring
+
+## Engineering Projects
+
+| Project | Technologies |
+|---|---|
+| AI Ticket Classifier | Python, Scikit-learn, Naive Bayes |
+| Local LLM Engineering | Ollama, Qwen, LLM Evaluation |
+| [SOC Home Lab](https://github.com/zeleke95-del/soc-lab-leon) | Log Analysis, Security Monitoring |
+
+## Currently Learning
+
+- LLM API Integration
+- Embeddings & Vector Databases
+- Retrieval-Augmented Generation (RAG)
+- Docker & Model Deployment
+- AI Agents & LLMOps
