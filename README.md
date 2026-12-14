@@ -37,8 +37,8 @@ Machine Learning and intelligent automation.
 
 | Project | Technologies |
 |---|---|
-| AI Ticket Classifier | Python, Scikit-learn, Naive Bayes |
-| Local LLM Engineering | Ollama, Qwen, LLM Evaluation |
+| [AI Ticket Classifier](https://github.com/zeleke95-del/ai-ticket-classifier) | Python, Scikit-learn, Naive Bayes |
+| [Local LLM Engineering](https://github.com/zeleke95-del/local-llm-engineering) | Ollama, Qwen, Prompt Engineering, LLM Evaluation |
 | [SOC Home Lab](https://github.com/zeleke95-del/soc-lab-leon) | Log Analysis, Security Monitoring |
 
 ## Currently Learning
